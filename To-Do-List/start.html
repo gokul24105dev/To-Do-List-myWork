@@ -1,0 +1,78 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <div class="container">
+    <h2 class="titlee">To Do List</h2>
+    <input id="input">
+    <button onclick="add()" class="add">Add Task</button>
+    <ul id="lists">
+    <li>Fix Your Goal <button onclick="del(event)" class="Done">✔️</button></li>
+</ul>
+</div>
+</body>
+
+
+
+<script>
+    var input = document.getElementById("input")
+    var lists = document.getElementById("lists")
+    var input = document.getElementById("input")
+    function add()
+    {
+        var listitem = document.createElement("li")
+        listitem.innerHTML = input.value  +"<button onclick='del(event)' class='add' >✔️</button>" 
+        lists.append(listitem)
+    }
+    function del(event)
+    {
+        event.target.parentElement.remove()
+    }
+</script>
+
+<style>
+    .container{
+        width: 350px;
+        height: 450px;
+        border: solid rgba(136, 134, 134, 0.879);
+        border-width: 1px;
+        box-shadow: 10px 10px 10px;
+        border-radius: 10px;
+        background-color: rgba(178, 224, 248, 0.906);
+    }
+    .titlee{
+        padding-left: 25px;
+        font-size: 40px;
+        color: rgba(24, 6, 6, 0.733);
+        font-family: "Work Sans";
+        font-weight: 700;
+    }
+    #input{
+        margin-left: 30px;
+        color: rgb(0, 0, 0);
+        background-color: rgb(238, 205, 219);
+        border: 1px solid ;
+        height: 20px;
+        width: 200px;
+        font-family: "Roboto";
+    }
+    .add{
+        color: rgb(0, 0, 0);
+        background-color: rgba(207, 231, 185, 0.879);
+        border: 1px solid;
+        box-shadow: none;
+        border-radius: 8px;
+        font-weight: 500;
+    }
+    #lists{
+        font-family: "Roboto";
+        font-size: 16px;
+        font-weight: 400;
+    }
+    .done{
+        border-radius: 50px;
+        box-shadow: none;
+        border: solid 1px;
+        background-color: rgb(238, 205, 291);
+    }
+</style>
+
